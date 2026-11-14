@@ -5,3 +5,6 @@ Monitoring Soziale Stadtentwicklung
 
 # Bevölkerungsverteilungen Berlins
 ![Berlin_LOR](https://github.com/AntonHofmann2004/GIS/blob/main/Berlin_LOR.png?raw=true)
+
+# Standortanalyse Neueröffnung KFC-Filiale Berlin
+![Standortanalyse](https://github.com/AntonHofmann2004/GIS/blob/main/Standortanalyse.png?raw=true)
