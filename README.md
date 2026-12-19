@@ -10,4 +10,4 @@ Monitoring Soziale Stadtentwicklung
 ![Standortanalyse](https://github.com/AntonHofmann2004/GIS/blob/main/Standortanalyse.png?raw=true)
 
 # Standortanalyse Neueröffnung KFC-Filiale Berlin Ergänzung Neigung
-![Standortanalyse6](https://github.com/AntonHofmann2004/GIS/blob/main/Standortanalyse.png?raw=true)
+![Standortanalyse6](https://github.com/AntonHofmann2004/GIS/blob/main/Standortanalyse6.png?raw=true)
